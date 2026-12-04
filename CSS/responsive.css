@@ -432,3 +432,27 @@
 @media screen and (min-width: 1300px) {
 
 }
+
+@media screen and (max-width: 767.98px) {
+    .Projects .project-card-stage {
+        height: 520px;
+    }
+    .Projects .project-card-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: 43% 57%;
+    }
+    .Projects .project-card-copy {
+        padding: 18px 20px;
+    }
+    .Projects .project-card-copy h4 {
+        margin-bottom: 8px;
+        font-size: 20px;
+    }
+    .Projects .project-card-tag {
+        margin-bottom: 7px;
+    }
+    .Projects .project-card-copy p {
+        margin-bottom: 12px;
+        font-size: 15px;
+    }
+}
