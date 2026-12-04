@@ -198,9 +198,6 @@
     header nav .container .responsive {
         display: flex;
     }
-    header nav .container #responsive:checked + .ul {
-        display: flex;
-    }
     header nav .container .ul {
     display: none;
     }
@@ -434,6 +431,69 @@
 }
 
 @media screen and (max-width: 767.98px) {
+    header nav,
+    header nav.nav-open {
+        height: 65px;
+    }
+    header nav .container .responsive {
+        z-index: 3;
+        cursor: pointer;
+        display: flex;
+    }
+    header nav.nav-open .container .responsive span:nth-child(1) {
+        transform: translateY(10px) rotate(45deg);
+    }
+    header nav.nav-open .container .responsive span:nth-child(2) {
+        opacity: 0;
+    }
+    header nav.nav-open .container .responsive span:nth-child(3) {
+        transform: translateY(-10px) rotate(-45deg);
+    }
+    header nav .container .responsive span {
+        transition: 220ms ease;
+    }
+    header nav .container .ul {
+        display: none;
+    }
+    header nav.nav-open .container .ul {
+        position: fixed;
+        top: 72px;
+        right: 12px;
+        left: 12px;
+        width: auto;
+        max-width: 420px;
+        margin-left: auto;
+        padding: 10px;
+        display: flex;
+        border: 1px solid rgba(137, 112, 79, 0.5);
+        border-radius: 14px;
+        background: rgba(252, 214, 164, 0.96);
+        backdrop-filter: blur(16px);
+        box-shadow: 0 18px 40px rgba(70, 57, 40, 0.32);
+        animation: mobile-menu-in 180ms ease-out both;
+    }
+    header nav.nav-open .container .ul ul {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+    header nav.nav-open .container .ul ul li a {
+        display: block;
+        padding: 12px 14px;
+        border-radius: 8px;
+    }
+    header nav.nav-open .container .ul ul li + li a {
+        margin-top: 4px;
+    }
+    header nav.nav-open .container .ul ul li a:hover,
+    header nav.nav-open .container .ul ul li a[aria-current="page"] {
+        color: var(--sixth-color);
+        background: rgba(255, 255, 255, 0.32);
+    }
+}
+
+@media screen and (max-width: 767.98px) {
     .Projects .project-card-stage {
         height: 520px;
     }
@@ -454,5 +514,16 @@
     .Projects .project-card-copy p {
         margin-bottom: 12px;
         font-size: 15px;
+    }
+}
+
+@keyframes mobile-menu-in {
+    from {
+        opacity: 0;
+        transform: translateY(-8px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
     }
 }

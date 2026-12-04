@@ -15,6 +15,8 @@
 html {
     background-color: var(--main-color);
     animation: scrollbar-color 5s linear 0s 1 normal forwards;
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
 }
 .parent {
     overflow: auto;

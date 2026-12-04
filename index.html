@@ -52,13 +52,12 @@
                     <div class="image">
                         <img src="./attachments/wallpapers/myProfilePicture.jpg" alt="ME" loading="eager">
                     </div>
-                    <input type="checkbox" id="responsive">
-                    <label for="responsive" class="responsive">
+                    <button type="button" id="responsive" class="responsive" aria-controls="main-navigation" aria-expanded="false" aria-label="Open navigation menu">
                         <span></span>
                         <span></span>
                         <span></span>
-                    </label>
-                    <div class="ul">
+                    </button>
+                    <div class="ul" id="main-navigation">
                         <ul>
                             <li><a href="#Home">Home</a></li>
                             <li><a href="#AboutMe">About Me</a></li>
@@ -447,6 +446,7 @@
             </div>
         </footer>
 
+        <script src="./JS/main.js"></script>
         <script src="./JS/card-swap.js"></script>
         <script>
             document.addEventListener('DOMContentLoaded', function () {

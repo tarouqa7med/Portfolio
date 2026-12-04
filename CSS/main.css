@@ -118,9 +118,6 @@ header nav .container .responsive span {
     background-color: var(--fifth-color);
     display: block;
 }
-header nav .container #responsive {
-    opacity: 0;
-}
 header .container.parent {
     width: 100%;
     max-width: 100%;
